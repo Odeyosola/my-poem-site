@@ -1,0 +1,49 @@
+body{
+    background-image: url(poemx.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1{
+    color: rgb(184, 0, 0);
+    text-align: center;
+    justify-content: center;
+    text-decoration: solid;
+    text-transform: capitalize;
+    text-overflow: ellipsis;
+    text-shadow: 2px 2px 9px rgb(0, 42, 167);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 249px;
+    font-weight: lighter;
+    font-style: italic;
+    font-display: auto;
+    margin-bottom: 715px;
+}
+
+dd{
+    color: ivory;
+    margin-left: 51px;
+    text-decoration: solid;
+    text-transform: capitalize;
+    text-overflow: clip;
+    text-shadow: 3px 3px 14px rgb(208, 0, 0);
+    font-family: lucida, Arial, sans-serif;
+    font-size: large;
+    font-weight: lighter;
+    font-style: oblique;
+    letter-spacing: 2px;
+}
+
+footer{
+    color: rgb(176, 64, 45);
+    margin-top: 18%;
+    text-align: right;
+    justify-content: right;
+    text-overflow: ellipsis;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    font-weight: lighter;
+    font-style: normal;
+
+}
